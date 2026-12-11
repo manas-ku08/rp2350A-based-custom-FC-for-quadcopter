@@ -7,6 +7,14 @@ At that time i was as student which means i need to ask my parents to give me mo
 
 This is my first full proper PCB build, currently only PCB design with outdated MPU6050 , BMP280 and NRF24l01 because i got breakout boards of them for testing on rig first hence those same components i used for PCB design also :).
 
+Here is 3d image :-
+Top view
+<img width="1337" height="754" alt="top" src="https://github.com/user-attachments/assets/047e7ccf-72e6-4b2b-8cd5-4619de567c95" />
+
+Bottom view
+<img width="1337" height="754" alt="bottom" src="https://github.com/user-attachments/assets/665aca07-b456-48fb-8166-ae1b6c0abaa2" />
+
+
 Here is schematic :-
 1) Main Page
 <img width="1097" height="758" alt="image" src="https://github.com/user-attachments/assets/63b63407-0329-4d13-8cb9-67e9e6838d56" />
