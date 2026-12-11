@@ -9,6 +9,16 @@ This is my first full proper PCB build, currently only PCB design with outdated 
 
 Here is schematic :-
 
-[schematics.pdf](https://github.com/user-attachments/files/36236223/schematics.pdf)
+<img width="1097" height="758" alt="image" src="https://github.com/user-attachments/assets/63b63407-0329-4d13-8cb9-67e9e6838d56" />
 
+<img width="1309" height="849" alt="image" src="https://github.com/user-attachments/assets/2456b669-94d9-4803-b6de-82e9442ab106" />
 
+<img width="1231" height="745" alt="image" src="https://github.com/user-attachments/assets/c61068f6-2657-4ddb-9c61-ca1a4e27931c" />
+
+<img width="696" height="442" alt="image" src="https://github.com/user-attachments/assets/c1d01f34-d3bb-4f43-ad55-54447bd2836a" />
+
+<img width="1074" height="773" alt="image" src="https://github.com/user-attachments/assets/0d56b848-fb69-424c-b064-84625fa0a378" />
+
+<img width="1161" height="829" alt="image" src="https://github.com/user-attachments/assets/eb512a05-45e2-41f8-9c91-0d5e5d047eba" />
+
+<img width="1245" height="691" alt="image" src="https://github.com/user-attachments/assets/ad595caa-01fd-4796-a489-7be7a3ef497f" />
