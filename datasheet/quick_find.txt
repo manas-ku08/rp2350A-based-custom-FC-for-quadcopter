@@ -1,0 +1,19 @@
+///////// footprint ////////////////////
+bmp280 - 40
+mpu6050 - 42
+W25Q128JVS - 69
+ABM8-272-T3 - 2
+NCP1117_3.3V_LDO - 17
+type_C - 3
+diode - 10
+
+
+///////// application circuit //////
+bmp280 - 36
+mpu6050 - 22
+ICM-42605(or eg) - 20
+W25Q128JVS(pico2) - 23
+ABM8-272-T3(pico2) - 23
+NCP1117_3.3V_LDO - 2
+type_C(eg) - 1
+diode(pico2) - 23
